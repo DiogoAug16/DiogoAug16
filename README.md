@@ -11,7 +11,7 @@
 <!-- ![Seja Bem Vindo!](https://gradient-svg-generator.vercel.app/api/svg?text=Seja+Bem+Vindo%21&height=199&gradientType=typewriterEnhanced&duration=4s&color0=0D1117&color1=158CF7&color2=158CF7&color3=158CF7) -->
 
 <p align="center">
-  <img src="./.github/assets/capivara-digitando.gif" width="48%" align="middle" alt="Capivara de moletom digitando em um notebook" /><img src="./.github/assets/welcome.svg" width="50%" align="middle" alt="Seja bem-vindo. Eu sou o Diogo, dev do Brasil" />
+  <img src="./.github/assets/gato-digitando.gif" width="48%" align="middle" alt="Gato laranja de moletom digitando em um notebook" /><img src="./.github/assets/welcome.svg" width="50%" align="middle" alt="Seja bem-vindo. Eu sou o Diogo, dev do Brasil" />
 </p>
 
 <!-- 0D1117 -->
@@ -80,7 +80,7 @@
 <!-- ![Até mais 👋](https://gradient-svg-generator.vercel.app/api/svg?text=At%C3%A9+mais+%F0%9F%91%8B&height=300&gradientType=typewriterEnhanced&duration=4s&color0=0D1117&color1=158CF7&color2=158CF7&color3=158CF7) -->
 
 <p align="center">
-  <img src="./.github/assets/goodbye.svg" width="50%" align="middle" alt="Até mais! Obrigado pela visita" /><img src="./.github/assets/capivara-dormindo.gif" width="48%" align="middle" alt="Capivara dormindo na mesa com tapa-olho" />
+  <img src="./.github/assets/goodbye.svg" width="50%" align="middle" alt="Até mais! Obrigado pela visita" /><img src="./.github/assets/gato-dormindo.gif" width="48%" align="middle" alt="Gato laranja dormindo na mesa com tapa-olho lilás" />
 </p>
 
 <div align="center">
