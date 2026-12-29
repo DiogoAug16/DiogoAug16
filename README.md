@@ -73,10 +73,6 @@
 
 <img src="https://raw.githubusercontent.com/DiogoAug16/DiogoAug16/output/snake.svg" alt="Snake animation" />
 
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=DiogoAug16.DiogoAug16&left_color=%230D1117&right_color=%23C2452D" />
-</div>
-
 ###
 
 <!-- <!-- ![Adeus 👋!](https://gradient-svg-generator.vercel.app/api/svg?text=Até+mais+👋&height=300&gradientType=textBox&duration=1s&color0=0D1117&color1=158CF7&color2=158CF7) -->
@@ -86,6 +82,10 @@
 <p align="center">
   <img src="./.github/assets/goodbye.svg" width="50%" align="middle" alt="Até mais! Obrigado pela visita" /><img src="./.github/assets/capivara-dormindo.gif" width="48%" align="middle" alt="Capivara dormindo na mesa com tapa-olho" />
 </p>
+
+<div align="center">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=DiogoAug16.DiogoAug16&left_color=%230D1117&right_color=%23C2452D" />
+</div>
 
 <!-- ![Até mais 👋](https://gradient-svg-generator.vercel.app/api/svg?text=At%C3%A9+mais+%F0%9F%91%8B&height=300&gradientType=cyberSymbiosis&duration=7s&color0=158CF7&color1=0D1117&color2=0D1117&color3=0D1117) -->
 
